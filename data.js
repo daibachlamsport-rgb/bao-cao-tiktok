@@ -42,7 +42,7 @@ window.DATA={
   },
   {
    "chi_so": "Đánh giá tiêu cực liên quan người bán",
-   "gia_tri": "0.11",
+   "gia_tri": "0.08",
    "muc_tieu": "0.5",
    "chieu": "max",
    "don_vi": "%",
@@ -58,7 +58,7 @@ window.DATA={
   },
   {
    "chi_so": "Thời gian phản hồi trung bình",
-   "gia_tri": "1.39",
+   "gia_tri": "1.33",
    "muc_tieu": "1",
    "chieu": "max",
    "don_vi": "giờ",
@@ -66,7 +66,7 @@ window.DATA={
   },
   {
    "chi_so": "Tỷ lệ trả lời trong 12 giờ",
-   "gia_tri": "96",
+   "gia_tri": "96.44",
    "muc_tieu": "85",
    "chieu": "min",
    "don_vi": "%",
@@ -74,7 +74,7 @@ window.DATA={
   },
   {
    "chi_so": "Tỷ lệ hài lòng qua chat",
-   "gia_tri": "71.95",
+   "gia_tri": "74.71",
    "muc_tieu": "70",
    "chieu": "min",
    "don_vi": "%",
@@ -141,6 +141,12 @@ window.DATA={
    "gui_muon_pct": "2.79",
    "gui_nhanh_pct": "85.6",
    "phan_hoi_gio": "1.39"
+  },
+  {
+   "ngay": "2026-12-03",
+   "gui_muon_pct": "2.79",
+   "gui_nhanh_pct": "85.6",
+   "phan_hoi_gio": "1.33"
   }
  ],
  "issues": [
@@ -171,7 +177,7 @@ window.DATA={
   {
    "loai": "Cảnh báo",
    "noi_dung": "Phản hồi tiêu cực về cảm nhận đơn hàng",
-   "ngay": "31/05/2026",
+   "ngay": "29/05/2026",
    "trang_thai": "Cảnh báo (chưa đọc)"
   },
   {
@@ -309,7 +315,7 @@ window.DATA={
   }
  ],
  "meta": {
-  "ngay_du_lieu": "02/12/2026",
+  "ngay_du_lieu": "03/12/2026",
   "ghi_chu_muon": "17"
  }
 };
