@@ -2,7 +2,7 @@ window.DATA={
  "metrics": [
   {
    "chi_so": "Gửi hàng muộn",
-   "gia_tri": "2.79",
+   "gia_tri": "5.21",
    "muc_tieu": "4",
    "chieu": "max",
    "don_vi": "%",
@@ -10,7 +10,7 @@ window.DATA={
   },
   {
    "chi_so": "Gửi hàng nhanh",
-   "gia_tri": "85.6",
+   "gia_tri": "87.15",
    "muc_tieu": "90",
    "chieu": "min",
    "don_vi": "%",
@@ -18,7 +18,7 @@ window.DATA={
   },
   {
    "chi_so": "Hủy đơn do lỗi người bán",
-   "gia_tri": "0",
+   "gia_tri": "0.22",
    "muc_tieu": "2.5",
    "chieu": "max",
    "don_vi": "%",
@@ -42,7 +42,7 @@ window.DATA={
   },
   {
    "chi_so": "Đánh giá tiêu cực liên quan người bán",
-   "gia_tri": "0.07",
+   "gia_tri": "0.08",
    "muc_tieu": "0.5",
    "chieu": "max",
    "don_vi": "%",
@@ -58,7 +58,7 @@ window.DATA={
   },
   {
    "chi_so": "Thời gian phản hồi trung bình",
-   "gia_tri": "1.22",
+   "gia_tri": "1.12",
    "muc_tieu": "1",
    "chieu": "max",
    "don_vi": "giờ",
@@ -66,7 +66,7 @@ window.DATA={
   },
   {
    "chi_so": "Tỷ lệ trả lời trong 12 giờ",
-   "gia_tri": "96.62",
+   "gia_tri": "96.98",
    "muc_tieu": "85",
    "chieu": "min",
    "don_vi": "%",
@@ -74,7 +74,7 @@ window.DATA={
   },
   {
    "chi_so": "Tỷ lệ hài lòng qua chat",
-   "gia_tri": "74.16",
+   "gia_tri": "73.86",
    "muc_tieu": "70",
    "chieu": "min",
    "don_vi": "%",
@@ -165,6 +165,12 @@ window.DATA={
    "gui_muon_pct": "2.79",
    "gui_nhanh_pct": "85.6",
    "phan_hoi_gio": "1.22"
+  },
+  {
+   "ngay": "2026-12-08",
+   "gui_muon_pct": "5.21",
+   "gui_nhanh_pct": "87.15",
+   "phan_hoi_gio": "1.12"
   }
  ],
  "issues": [
@@ -243,97 +249,139 @@ window.DATA={
  ],
  "late_daily": [
   {
-   "ngay": "24/11",
-   "so_don_muon": "1"
-  },
-  {
-   "ngay": "25/11",
-   "so_don_muon": "1"
-  },
-  {
-   "ngay": "26/11",
+   "ngay": "28/11",
    "so_don_muon": "6"
   },
   {
-   "ngay": "27/11",
-   "so_don_muon": "7"
+   "ngay": "29/11",
+   "so_don_muon": "12"
   },
   {
-   "ngay": "28/11",
+   "ngay": "30/11",
+   "so_don_muon": "6"
+  },
+  {
+   "ngay": "01/12",
+   "so_don_muon": "2"
+  },
+  {
+   "ngay": "02/12",
+   "so_don_muon": "1"
+  },
+  {
+   "ngay": "03/12",
+   "so_don_muon": "2"
+  },
+  {
+   "ngay": "04/12",
+   "so_don_muon": "1"
+  },
+  {
+   "ngay": "05/12",
    "so_don_muon": "2"
   }
  ],
  "late_category": [
   {
-   "nhom": "Giày",
-   "so_don": "14",
-   "so_san_pham": "14"
+   "nhom": "Vợt",
+   "so_don": "17",
+   "so_san_pham": "17"
   },
   {
-   "nhom": "Vợt",
-   "so_don": "2",
-   "so_san_pham": "2"
+   "nhom": "Giày",
+   "so_don": "9",
+   "so_san_pham": "9"
   },
   {
    "nhom": "Quần áo",
+   "so_don": "5",
+   "so_san_pham": "6"
+  },
+  {
+   "nhom": "Phụ kiện",
    "so_don": "1",
-   "so_san_pham": "2"
+   "so_san_pham": "1"
   }
  ],
  "late_top": [
   {
    "san_pham": "Giày cầu lông chính hãng Li-Ning THUNDER 2 PRO P-AYAW001 NEW 2026",
-   "so_don": "8",
-   "so_san_pham": "8"
+   "so_don": "3",
+   "so_san_pham": "3"
   },
   {
-   "san_pham": "Áo dài tay nam chính hãng Li-Ning ATLW017",
+   "san_pham": "Vợt Cầu Lông Li-Ning Bladex 800 Speed & Power - 4U P-AYPW003-4V",
+   "so_don": "2",
+   "so_san_pham": "2"
+  },
+  {
+   "san_pham": "Vợt cầu lông Li-Ning TECTONIC 3 - 4U Green AYPT419-4E Carbon Cán Vợt",
+   "so_don": "2",
+   "so_san_pham": "2"
+  },
+  {
+   "san_pham": "Áo Cầu Lông Nam Chính Hãng Li-Ning P-AAYV151",
    "so_don": "1",
    "so_san_pham": "2"
   },
   {
-   "san_pham": "Giày cầu lông chính hãng Li-Ning ALMIGHTY V 1.0 AYTT001",
+   "san_pham": "Cước Cầu Lông No1 Chính Hãng Li-Ning AXJT017",
    "so_don": "1",
    "so_san_pham": "1"
   },
   {
-   "san_pham": "Giày cầu lông chính hãng Li-Ning ALMIGHTY V 2.0 ( 8 Màu )",
+   "san_pham": "Áo cầu lông nam chính hãng Li-Ning AHST347 Thoáng khí, nhanh khô",
    "so_don": "1",
    "so_san_pham": "1"
   },
   {
-   "san_pham": "Giày cầu lông Li-Ning JF LITE AYTU025",
+   "san_pham": "Vợt cầu lông Li-ning BLADEX 900 Pink 3U & 4U - P-AYPU047",
    "so_don": "1",
    "so_san_pham": "1"
   },
   {
-   "san_pham": "Vợt Cầu Lông Halbertec 3000 Chính Hãng Li-Ning P-AYPV011-4",
+   "san_pham": "Quần Short Nữ Chính Hãng Li-Ning P-AAPR078",
    "so_don": "1",
    "so_san_pham": "1"
   },
   {
-   "san_pham": "Giày Tennis, Pickleball chính hãng Li-Ning SECURE PRO ATAV003",
+   "san_pham": "Vợt Cầu Lông Chính Hãng Li-Ning AXFORCE 30 EX-STRONG - 5U P-AYPV005-5V",
    "so_don": "1",
    "so_san_pham": "1"
   },
   {
-   "san_pham": "Giày chạy bộ Nam chính hãng Li-Ning INFINITY 6 ARHW017",
+   "san_pham": "Vợt Cầu Lông WindStorm 79S P-AYPT447-5 (5U) Cán Vợt Thể Thao",
    "so_don": "1",
    "so_san_pham": "1"
   },
   {
-   "san_pham": "[ BST LN X SHIDA ] Giày Cầu Lông Unisex Li-Ning BLADE MAX SHIDA",
+   "san_pham": "[ BST LN X SHIDA ] Giày Cầu Lông Unisex Li-Ning BLADE MAX SHIDA P-AYAU003 (Tặng Card)",
    "so_don": "1",
    "so_san_pham": "1"
   },
   {
-   "san_pham": "Khung vợt cầu Lông Li-Ning Axforce Warrior - 4U P-AYPW039-4V",
+   "san_pham": "Giày Cầu Lông Nam Và Nữ Chính Hãng Li-Ning SONIC BOOM VI P-AYZW014",
+   "so_don": "1",
+   "so_san_pham": "1"
+  },
+  {
+   "san_pham": "Vợt cầu lông chính hãng Li-Ning Halbertec Motor Pro Pink - 4U & 5U P-AYPV043-4",
+   "so_don": "1",
+   "so_san_pham": "1"
+  },
+  {
+   "san_pham": "Vợt cầu lông Li-Ning AXFORCE 70 Black Silver AYPT277（5U & 4U)",
+   "so_don": "1",
+   "so_san_pham": "1"
+  },
+  {
+   "san_pham": "Vợt cầu lông Li-Ning Halbertec 4000 (4U) P-AYPV009-4V",
    "so_don": "1",
    "so_san_pham": "1"
   }
  ],
  "meta": {
-  "ngay_du_lieu": "06/12/2026",
-  "ghi_chu_muon": "17"
+  "ngay_du_lieu": "08/12/2026",
+  "ghi_chu_muon": "32"
  }
 };
