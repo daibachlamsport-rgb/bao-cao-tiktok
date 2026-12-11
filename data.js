@@ -42,7 +42,7 @@ window.DATA={
   },
   {
    "chi_so": "Đánh giá tiêu cực liên quan người bán",
-   "gia_tri": "0.08",
+   "gia_tri": "0.07",
    "muc_tieu": "0.5",
    "chieu": "max",
    "don_vi": "%",
@@ -50,7 +50,7 @@ window.DATA={
   },
   {
    "chi_so": "Hoàn tiền và trả hàng do lỗi người bán",
-   "gia_tri": "0.19",
+   "gia_tri": "0.23",
    "muc_tieu": "1.5",
    "chieu": "max",
    "don_vi": "%",
@@ -58,7 +58,7 @@ window.DATA={
   },
   {
    "chi_so": "Thời gian phản hồi trung bình",
-   "gia_tri": "0.93",
+   "gia_tri": "0.95",
    "muc_tieu": "1",
    "chieu": "max",
    "don_vi": "giờ",
@@ -66,7 +66,7 @@ window.DATA={
   },
   {
    "chi_so": "Tỷ lệ trả lời trong 12 giờ",
-   "gia_tri": "97.61",
+   "gia_tri": "97.97",
    "muc_tieu": "85",
    "chieu": "min",
    "don_vi": "%",
@@ -74,7 +74,7 @@ window.DATA={
   },
   {
    "chi_so": "Tỷ lệ hài lòng qua chat",
-   "gia_tri": "73.86",
+   "gia_tri": "72.94",
    "muc_tieu": "70",
    "chieu": "min",
    "don_vi": "%",
@@ -183,6 +183,12 @@ window.DATA={
    "gui_muon_pct": "5.21",
    "gui_nhanh_pct": "87.15",
    "phan_hoi_gio": "0.93"
+  },
+  {
+   "ngay": "2026-12-11",
+   "gui_muon_pct": "5.21",
+   "gui_nhanh_pct": "87.15",
+   "phan_hoi_gio": "0.95"
   }
  ],
  "issues": [
@@ -393,7 +399,7 @@ window.DATA={
   }
  ],
  "meta": {
-  "ngay_du_lieu": "10/12/2026",
+  "ngay_du_lieu": "11/12/2026",
   "ghi_chu_muon": "32"
  }
 };
