@@ -58,7 +58,7 @@ window.DATA={
   },
   {
    "chi_so": "Thời gian phản hồi trung bình",
-   "gia_tri": "0.95",
+   "gia_tri": "0.85",
    "muc_tieu": "1",
    "chieu": "max",
    "don_vi": "giờ",
@@ -66,7 +66,7 @@ window.DATA={
   },
   {
    "chi_so": "Tỷ lệ trả lời trong 12 giờ",
-   "gia_tri": "97.97",
+   "gia_tri": "98.35",
    "muc_tieu": "85",
    "chieu": "min",
    "don_vi": "%",
@@ -74,7 +74,7 @@ window.DATA={
   },
   {
    "chi_so": "Tỷ lệ hài lòng qua chat",
-   "gia_tri": "72.94",
+   "gia_tri": "72.09",
    "muc_tieu": "70",
    "chieu": "min",
    "don_vi": "%",
@@ -189,6 +189,12 @@ window.DATA={
    "gui_muon_pct": "5.21",
    "gui_nhanh_pct": "87.15",
    "phan_hoi_gio": "0.95"
+  },
+  {
+   "ngay": "2026-12-12",
+   "gui_muon_pct": "5.21",
+   "gui_nhanh_pct": "87.15",
+   "phan_hoi_gio": "0.85"
   }
  ],
  "issues": [
@@ -302,8 +308,8 @@ window.DATA={
  "late_category": [
   {
    "nhom": "Vợt",
-   "so_don": "17",
-   "so_san_pham": "17"
+   "so_don": "16",
+   "so_san_pham": "16"
   },
   {
    "nhom": "Giày",
@@ -317,8 +323,8 @@ window.DATA={
   },
   {
    "nhom": "Phụ kiện",
-   "so_don": "1",
-   "so_san_pham": "1"
+   "so_don": "2",
+   "so_san_pham": "2"
   }
  ],
  "late_top": [
@@ -399,7 +405,7 @@ window.DATA={
   }
  ],
  "meta": {
-  "ngay_du_lieu": "11/12/2026",
+  "ngay_du_lieu": "12/12/2026",
   "ghi_chu_muon": "32"
  }
 };
