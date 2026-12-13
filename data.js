@@ -66,7 +66,7 @@ window.DATA={
   },
   {
    "chi_so": "Tỷ lệ trả lời trong 12 giờ",
-   "gia_tri": "98.35",
+   "gia_tri": "98.34",
    "muc_tieu": "85",
    "chieu": "min",
    "don_vi": "%",
@@ -74,7 +74,7 @@ window.DATA={
   },
   {
    "chi_so": "Tỷ lệ hài lòng qua chat",
-   "gia_tri": "72.09",
+   "gia_tri": "70.93",
    "muc_tieu": "70",
    "chieu": "min",
    "don_vi": "%",
@@ -192,6 +192,12 @@ window.DATA={
   },
   {
    "ngay": "2026-12-12",
+   "gui_muon_pct": "5.21",
+   "gui_nhanh_pct": "87.15",
+   "phan_hoi_gio": "0.85"
+  },
+  {
+   "ngay": "2026-12-13",
    "gui_muon_pct": "5.21",
    "gui_nhanh_pct": "87.15",
    "phan_hoi_gio": "0.85"
@@ -405,7 +411,7 @@ window.DATA={
   }
  ],
  "meta": {
-  "ngay_du_lieu": "12/12/2026",
+  "ngay_du_lieu": "13/12/2026",
   "ghi_chu_muon": "32"
  }
 };
