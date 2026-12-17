@@ -42,7 +42,7 @@ window.DATA={
   },
   {
    "chi_so": "Đánh giá tiêu cực liên quan người bán",
-   "gia_tri": "0.07",
+   "gia_tri": "0.11",
    "muc_tieu": "0.5",
    "chieu": "max",
    "don_vi": "%",
@@ -58,7 +58,7 @@ window.DATA={
   },
   {
    "chi_so": "Thời gian phản hồi trung bình",
-   "gia_tri": "0.78",
+   "gia_tri": "0.76",
    "muc_tieu": "1",
    "chieu": "max",
    "don_vi": "giờ",
@@ -66,7 +66,7 @@ window.DATA={
   },
   {
    "chi_so": "Tỷ lệ trả lời trong 12 giờ",
-   "gia_tri": "98.8",
+   "gia_tri": "98.93",
    "muc_tieu": "85",
    "chieu": "min",
    "don_vi": "%",
@@ -74,7 +74,7 @@ window.DATA={
   },
   {
    "chi_so": "Tỷ lệ hài lòng qua chat",
-   "gia_tri": "72.41",
+   "gia_tri": "73.49",
    "muc_tieu": "70",
    "chieu": "min",
    "don_vi": "%",
@@ -213,6 +213,12 @@ window.DATA={
    "gui_muon_pct": "10.28",
    "gui_nhanh_pct": "93.36",
    "phan_hoi_gio": "0.78"
+  },
+  {
+   "ngay": "2026-12-17",
+   "gui_muon_pct": "10.28",
+   "gui_nhanh_pct": "93.36",
+   "phan_hoi_gio": "0.76"
   }
  ],
  "issues": [
@@ -220,7 +226,7 @@ window.DATA={
    "loai": "Giới hạn đơn hàng",
    "noi_dung": "Gửi hàng muộn cao (Giới hạn đơn hàng)",
    "ngay": "14/12/2026",
-   "trang_thai": "Chờ xử lý, chưa khiếu nại (còn 9 giờ 58 phút để khiếu nại)"
+   "trang_thai": "Chưa khiếu nại (Hồ sơ vi phạm ngày 14/12/2026)"
   },
   {
    "loai": "Giới hạn đơn hàng",
@@ -340,7 +346,7 @@ window.DATA={
   }
  ],
  "meta": {
-  "ngay_du_lieu": "16/12/2026",
+  "ngay_du_lieu": "17/12/2026",
   "ghi_chu_muon": "5"
  }
 };
