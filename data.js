@@ -42,7 +42,7 @@ window.DATA={
   },
   {
    "chi_so": "Đánh giá tiêu cực liên quan người bán",
-   "gia_tri": "0.11",
+   "gia_tri": "0.15",
    "muc_tieu": "0.5",
    "chieu": "max",
    "don_vi": "%",
@@ -58,7 +58,7 @@ window.DATA={
   },
   {
    "chi_so": "Thời gian phản hồi trung bình",
-   "gia_tri": "0.76",
+   "gia_tri": "0.75",
    "muc_tieu": "1",
    "chieu": "max",
    "don_vi": "giờ",
@@ -66,7 +66,7 @@ window.DATA={
   },
   {
    "chi_so": "Tỷ lệ trả lời trong 12 giờ",
-   "gia_tri": "98.93",
+   "gia_tri": "99.05",
    "muc_tieu": "85",
    "chieu": "min",
    "don_vi": "%",
@@ -74,7 +74,7 @@ window.DATA={
   },
   {
    "chi_so": "Tỷ lệ hài lòng qua chat",
-   "gia_tri": "73.49",
+   "gia_tri": "76.14",
    "muc_tieu": "70",
    "chieu": "min",
    "don_vi": "%",
@@ -219,6 +219,12 @@ window.DATA={
    "gui_muon_pct": "10.28",
    "gui_nhanh_pct": "93.36",
    "phan_hoi_gio": "0.76"
+  },
+  {
+   "ngay": "2026-12-18",
+   "gui_muon_pct": "10.28",
+   "gui_nhanh_pct": "93.36",
+   "phan_hoi_gio": "0.75"
   }
  ],
  "issues": [
@@ -226,7 +232,7 @@ window.DATA={
    "loai": "Giới hạn đơn hàng",
    "noi_dung": "Gửi hàng muộn cao (Giới hạn đơn hàng)",
    "ngay": "14/12/2026",
-   "trang_thai": "Chưa khiếu nại (Hồ sơ vi phạm ngày 14/12/2026)"
+   "trang_thai": "Khiếu nại thành công, đã hủy cưỡng chế (Hồ sơ vi phạm ngày 14/12/2026)"
   },
   {
    "loai": "Giới hạn đơn hàng",
@@ -308,45 +314,134 @@ window.DATA={
   },
   {
    "ngay": "06/12",
+   "so_don_muon": "6"
+  },
+  {
+   "ngay": "07/12",
    "so_don_muon": "4"
+  },
+  {
+   "ngay": "08/12",
+   "so_don_muon": "5"
+  },
+  {
+   "ngay": "09/12",
+   "so_don_muon": "6"
+  },
+  {
+   "ngay": "10/12",
+   "so_don_muon": "9"
+  },
+  {
+   "ngay": "11/12",
+   "so_don_muon": "16"
+  },
+  {
+   "ngay": "12/12",
+   "so_don_muon": "38"
   }
  ],
  "late_category": [
   {
    "nhom": "Giày",
-   "so_don": "5",
-   "so_san_pham": "5"
+   "so_don": "40",
+   "so_san_pham": "41"
+  },
+  {
+   "nhom": "Vợt",
+   "so_don": "24",
+   "so_san_pham": "24"
+  },
+  {
+   "nhom": "Quần áo",
+   "so_don": "20",
+   "so_san_pham": "26"
+  },
+  {
+   "nhom": "Balo",
+   "so_don": "1",
+   "so_san_pham": "1"
   }
  ],
  "late_top": [
   {
-   "san_pham": "Giày cầu lông nam và nữ chính hãng Li-Ning ZJ 2.0 AYZU019 dành cho người chơi phong trào và chuyên nghiệp",
-   "so_don": "1",
-   "so_san_pham": "1"
-  },
-  {
-   "san_pham": "Giày cầu lông chính hãng Li-Ning ALMIGHTY V 1.0 AYTT001 dành cho cả nam và nữ, Người chơi phong trào và chuyên nghiệp Sneaker Sport",
-   "so_don": "1",
-   "so_san_pham": "1"
-  },
-  {
-   "san_pham": "Giày Chạy Bộ Nữ Chính Hãng Li-Ning INFINITY 6 ARHW018 [NEW]",
-   "so_don": "1",
-   "so_san_pham": "1"
-  },
-  {
    "san_pham": "Giày thời trang Nam Chính hãng Li-Ning Soft Go 3 Slip On AGLW009",
-   "so_don": "1",
-   "so_san_pham": "1"
+   "so_don": "4",
+   "so_san_pham": "4"
   },
   {
    "san_pham": "Giày chạy bộ Nam chính hãng Li-Ning INFINITY 6 ARHW017",
-   "so_don": "1",
-   "so_san_pham": "1"
+   "so_don": "4",
+   "so_san_pham": "4"
+  },
+  {
+   "san_pham": "Giày cầu lông chính hãng Li-Ning ALMIGHTY V 2.0 ( 8 Màu )",
+   "so_don": "4",
+   "so_san_pham": "4"
+  },
+  {
+   "san_pham": "Giày cầu lông chính hãng Li-Ning ALMIGHTY V 1.0 AYTT001 dành cho cả nam và nữ, Người chơi phong trào và chuyên nghiệp Sneaker Sport",
+   "so_don": "3",
+   "so_san_pham": "3"
+  },
+  {
+   "san_pham": "Vợt cầu lông Li-Ning HALBERTEC 5000 (3U & 4U) Cán Vợt Sport",
+   "so_don": "3",
+   "so_san_pham": "3"
+  },
+  {
+   "san_pham": "Giày cầu lông nam và nữ chính hãng Li-Ning JF LITE AYTU025 dành cho người chơi phong trào và chuyên nghiệp Unisex Sneaker",
+   "so_don": "3",
+   "so_san_pham": "3"
+  },
+  {
+   "san_pham": "Vợt Cầu Lông Li-Ning Bladex 800 Speed & Power - 4U P-AYPW003-4V",
+   "so_don": "3",
+   "so_san_pham": "3"
+  },
+  {
+   "san_pham": "Vợt cầu lông Li-Ning 3D CALIBAR 300 series (300B,300C,300) dành cho người chơi phong trào, chuyên nghiệp sử dụng vật liệu Carbon siễu dẫn bậc cao",
+   "so_don": "3",
+   "so_san_pham": "3"
+  },
+  {
+   "san_pham": "Giày cầu lông, pickleball chính hãng Li-Ning THUNDER 2 LITE P-AYTW003",
+   "so_don": "2",
+   "so_san_pham": "3"
+  },
+  {
+   "san_pham": "Giày cầu lông chính hãng Li-Ning SAGA 3 LITE AYTV003",
+   "so_don": "2",
+   "so_san_pham": "2"
+  },
+  {
+   "san_pham": "Giày Cầu Lông, Pickleball Nam Và Nữ Li-Ning SHI YUQI P-AYZW007 [ New 2026 ]",
+   "so_don": "2",
+   "so_san_pham": "2"
+  },
+  {
+   "san_pham": "Áo cầu lông nam chính hãng Li-Ning P-ATSU493 thoáng khí, mát mẻ, nhanh khô",
+   "so_don": "2",
+   "so_san_pham": "2"
+  },
+  {
+   "san_pham": "Giày cầu lông chính hãng Li-Ning THUNDER 2 PRO P-AYAW001 NEW 2026",
+   "so_don": "2",
+   "so_san_pham": "2"
+  },
+  {
+   "san_pham": "Giày Chạy Bộ Nam Chính Hãng Li-Ning CHITU 9 ARPW003",
+   "so_don": "2",
+   "so_san_pham": "2"
+  },
+  {
+   "san_pham": "Giày Tennis/Pickleball Li-Ning SORTIE SE P-AKPW001 [ NEW 2026 ]",
+   "so_don": "2",
+   "so_san_pham": "2"
   }
  ],
  "meta": {
-  "ngay_du_lieu": "17/12/2026",
-  "ghi_chu_muon": "5"
+  "ngay_du_lieu": "18/12/2026",
+  "ghi_chu_muon": "85"
  }
 };
