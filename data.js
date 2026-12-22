@@ -269,7 +269,7 @@ window.DATA={
    "loai": "Giới hạn đơn hàng của cửa hàng",
    "noi_dung": "Tỷ lệ gửi hàng muộn cao (Giới hạn đơn hàng của cửa hàng)",
    "ngay": "21/12/2026",
-   "trang_thai": "Chờ xử lý, Chưa khiếu nại, Còn 34 giờ 13 phút"
+   "trang_thai": "Chờ xử lý, Chưa khiếu nại, Còn 34 giờ 11 phút"
   },
   {
    "loai": "Giới hạn đơn hàng của cửa hàng",
@@ -290,8 +290,8 @@ window.DATA={
    "trang_thai": "Có cưỡng chế, Đã hết hạn"
   },
   {
-   "loai": "Đã đặt lại tên cửa hàng; Đã đặt lại ảnh đại diện của cửa hàng",
-   "noi_dung": "Vi phạm nhãn hiệu logo và tên cửa hàng (Đã đặt lại tên cửa hàng; Đã đặt lại ảnh đại diện của cửa hàng)",
+   "loai": "Đã đặt lại ảnh đại diện của cửa hàng; Đã đặt lại tên cửa hàng",
+   "noi_dung": "Vi phạm nhãn hiệu logo và tên cửa hàng (Đã đặt lại ảnh đại diện của cửa hàng; Đã đặt lại tên cửa hàng)",
    "ngay": "15/09/2026",
    "trang_thai": "Có cưỡng chế, Không cần khiếu nại"
   },
@@ -579,6 +579,6 @@ window.DATA={
  "meta": {
   "ngay_du_lieu": "22/12/2026",
   "ghi_chu_muon": "178",
-  "doc_luc": "12:08 22/12/2026 (robot, không qua Claude)"
+  "doc_luc": "12:10 22/12/2026 (robot, không qua Claude)"
  }
 };
