@@ -269,7 +269,7 @@ window.DATA={
    "loai": "Giới hạn đơn hàng của cửa hàng",
    "noi_dung": "Tỷ lệ gửi hàng muộn cao (Giới hạn đơn hàng của cửa hàng)",
    "ngay": "21/12/2026",
-   "trang_thai": "Chờ xử lý, Chưa khiếu nại, Còn 34 giờ 11 phút"
+   "trang_thai": "Chờ xử lý, Chưa khiếu nại, Còn 33 giờ 11 phút"
   },
   {
    "loai": "Giới hạn đơn hàng của cửa hàng",
@@ -579,6 +579,6 @@ window.DATA={
  "meta": {
   "ngay_du_lieu": "22/12/2026",
   "ghi_chu_muon": "178",
-  "doc_luc": "12:10 22/12/2026 (robot, không qua Claude)"
+  "doc_luc": "13:10 22/12/2026 (robot, không qua Claude)"
  }
 };
