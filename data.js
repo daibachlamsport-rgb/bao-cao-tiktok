@@ -52,7 +52,7 @@ window.DATA={
    "chieu": "max",
    "don_vi": "%",
    "nhom": "Đánh giá",
-   "ky": "22/11–21/12"
+   "ky": "23/11–22/12"
   },
   {
    "chi_so": "Đánh giá tiêu cực liên quan dịch vụ",
@@ -61,43 +61,43 @@ window.DATA={
    "chieu": "max",
    "don_vi": "%",
    "nhom": "Đánh giá",
-   "ky": "22/11–21/12"
+   "ky": "23/11–22/12"
   },
   {
    "chi_so": "Hoàn tiền và trả hàng do lỗi người bán",
-   "gia_tri": "0.19",
+   "gia_tri": "0.15",
    "muc_tieu": "1.5",
    "chieu": "max",
    "don_vi": "%",
    "nhom": "Đơn hàng",
-   "ky": "06/11–05/12"
+   "ky": "07/11–06/12"
   },
   {
    "chi_so": "Thời gian phản hồi trung bình",
-   "gia_tri": "0.79",
+   "gia_tri": "0.8",
    "muc_tieu": "1",
    "chieu": "max",
    "don_vi": "giờ",
    "nhom": "Chăm sóc khách",
-   "ky": "21/11–20/12"
+   "ky": "22/11–21/12"
   },
   {
    "chi_so": "Tỷ lệ trả lời trong 12 giờ",
-   "gia_tri": "98.36",
+   "gia_tri": "98.35",
    "muc_tieu": "85",
    "chieu": "min",
    "don_vi": "%",
    "nhom": "Chăm sóc khách",
-   "ky": "21/11–20/12"
+   "ky": "22/11–21/12"
   },
   {
    "chi_so": "Tỷ lệ hài lòng qua chat",
-   "gia_tri": "85.19",
+   "gia_tri": "85.37",
    "muc_tieu": "70",
    "chieu": "min",
    "don_vi": "%",
    "nhom": "Chăm sóc khách",
-   "ky": "21/11–20/12"
+   "ky": "22/11–21/12"
   }
  ],
  "daily": [
@@ -262,6 +262,12 @@ window.DATA={
    "gui_muon_pct": "25.92",
    "gui_nhanh_pct": "91.09",
    "phan_hoi_gio": "0.79"
+  },
+  {
+   "ngay": "2026-12-23",
+   "gui_muon_pct": "25.92",
+   "gui_nhanh_pct": "91.09",
+   "phan_hoi_gio": "0.8"
   }
  ],
  "issues": [
@@ -269,7 +275,7 @@ window.DATA={
    "loai": "Giới hạn đơn hàng của cửa hàng",
    "noi_dung": "Tỷ lệ gửi hàng muộn cao (Giới hạn đơn hàng của cửa hàng)",
    "ngay": "21/12/2026",
-   "trang_thai": "Chờ xử lý, Chưa khiếu nại, Còn 33 giờ 11 phút"
+   "trang_thai": "Đã hủy, Thành công"
   },
   {
    "loai": "Giới hạn đơn hàng của cửa hàng",
@@ -577,8 +583,8 @@ window.DATA={
   }
  ],
  "meta": {
-  "ngay_du_lieu": "22/12/2026",
+  "ngay_du_lieu": "23/12/2026",
   "ghi_chu_muon": "178",
-  "doc_luc": "13:10 22/12/2026 (robot, không qua Claude)"
+  "doc_luc": "13:10 23/12/2026 (robot, không qua Claude)"
  }
 };
