@@ -47,21 +47,21 @@ window.DATA={
   },
   {
    "chi_so": "Đánh giá tiêu cực liên quan người bán",
-   "gia_tri": "0.14",
-   "muc_tieu": "0.5",
-   "chieu": "max",
-   "don_vi": "%",
-   "nhom": "Đánh giá",
-   "ky": "24/11–23/12"
-  },
-  {
-   "chi_so": "Đánh giá tiêu cực liên quan dịch vụ",
    "gia_tri": "0.11",
    "muc_tieu": "0.5",
    "chieu": "max",
    "don_vi": "%",
    "nhom": "Đánh giá",
-   "ky": "24/11–23/12"
+   "ky": "25/11–24/12"
+  },
+  {
+   "chi_so": "Đánh giá tiêu cực liên quan dịch vụ",
+   "gia_tri": "0.07",
+   "muc_tieu": "0.5",
+   "chieu": "max",
+   "don_vi": "%",
+   "nhom": "Đánh giá",
+   "ky": "25/11–24/12"
   },
   {
    "chi_so": "Hoàn tiền và trả hàng do lỗi người bán",
@@ -70,34 +70,34 @@ window.DATA={
    "chieu": "max",
    "don_vi": "%",
    "nhom": "Đơn hàng",
-   "ky": "08/11–07/12"
+   "ky": "09/11–08/12"
   },
   {
    "chi_so": "Thời gian phản hồi trung bình",
-   "gia_tri": "0.8",
+   "gia_tri": "0.79",
    "muc_tieu": "1",
    "chieu": "max",
    "don_vi": "giờ",
    "nhom": "Chăm sóc khách",
-   "ky": "23/11–22/12"
+   "ky": "24/11–23/12"
   },
   {
    "chi_so": "Tỷ lệ trả lời trong 12 giờ",
-   "gia_tri": "98.22",
+   "gia_tri": "98.25",
    "muc_tieu": "85",
    "chieu": "min",
    "don_vi": "%",
    "nhom": "Chăm sóc khách",
-   "ky": "23/11–22/12"
+   "ky": "24/11–23/12"
   },
   {
    "chi_so": "Tỷ lệ hài lòng qua chat",
-   "gia_tri": "85.37",
+   "gia_tri": "83.95",
    "muc_tieu": "70",
    "chieu": "min",
    "don_vi": "%",
    "nhom": "Chăm sóc khách",
-   "ky": "23/11–22/12"
+   "ky": "24/11–23/12"
   }
  ],
  "daily": [
@@ -274,6 +274,12 @@ window.DATA={
    "gui_muon_pct": "25.92",
    "gui_nhanh_pct": "91.09",
    "phan_hoi_gio": "0.8"
+  },
+  {
+   "ngay": "2026-12-25",
+   "gui_muon_pct": "25.92",
+   "gui_nhanh_pct": "91.09",
+   "phan_hoi_gio": "0.79"
   }
  ],
  "issues": [
@@ -583,8 +589,8 @@ window.DATA={
   }
  ],
  "meta": {
-  "ngay_du_lieu": "24/12/2026",
+  "ngay_du_lieu": "25/12/2026",
   "ghi_chu_muon": "178",
-  "doc_luc": "13:10 24/12/2026 (robot, không qua Claude)"
+  "doc_luc": "13:10 25/12/2026 (robot, không qua Claude)"
  }
 };
