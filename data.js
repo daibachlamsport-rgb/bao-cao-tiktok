@@ -79,25 +79,25 @@ window.DATA={
    "chieu": "max",
    "don_vi": "giờ",
    "nhom": "Chăm sóc khách",
-   "ky": "24/11–23/12"
+   "ky": "25/11–24/12"
   },
   {
    "chi_so": "Tỷ lệ trả lời trong 12 giờ",
-   "gia_tri": "98.25",
+   "gia_tri": "98.37",
    "muc_tieu": "85",
    "chieu": "min",
    "don_vi": "%",
    "nhom": "Chăm sóc khách",
-   "ky": "24/11–23/12"
+   "ky": "25/11–24/12"
   },
   {
    "chi_so": "Tỷ lệ hài lòng qua chat",
-   "gia_tri": "83.95",
+   "gia_tri": "83.33",
    "muc_tieu": "70",
    "chieu": "min",
    "don_vi": "%",
    "nhom": "Chăm sóc khách",
-   "ky": "24/11–23/12"
+   "ky": "25/11–24/12"
   }
  ],
  "daily": [
@@ -280,6 +280,12 @@ window.DATA={
    "gui_muon_pct": "25.92",
    "gui_nhanh_pct": "91.09",
    "phan_hoi_gio": "0.79"
+  },
+  {
+   "ngay": "2026-12-26",
+   "gui_muon_pct": "25.92",
+   "gui_nhanh_pct": "91.09",
+   "phan_hoi_gio": "0.79"
   }
  ],
  "issues": [
@@ -308,8 +314,8 @@ window.DATA={
    "trang_thai": "Có cưỡng chế, Đã hết hạn"
   },
   {
-   "loai": "Đã đặt lại ảnh đại diện của cửa hàng; Đã đặt lại tên cửa hàng",
-   "noi_dung": "Vi phạm nhãn hiệu logo và tên cửa hàng (Đã đặt lại ảnh đại diện của cửa hàng; Đã đặt lại tên cửa hàng)",
+   "loai": "Đã đặt lại tên cửa hàng; Đã đặt lại ảnh đại diện của cửa hàng",
+   "noi_dung": "Vi phạm nhãn hiệu logo và tên cửa hàng (Đã đặt lại tên cửa hàng; Đã đặt lại ảnh đại diện của cửa hàng)",
    "ngay": "15/09/2026",
    "trang_thai": "Có cưỡng chế, Không cần khiếu nại"
   },
@@ -589,8 +595,8 @@ window.DATA={
   }
  ],
  "meta": {
-  "ngay_du_lieu": "25/12/2026",
+  "ngay_du_lieu": "26/12/2026",
   "ghi_chu_muon": "178",
-  "doc_luc": "13:10 25/12/2026 (robot, không qua Claude)"
+  "doc_luc": "13:10 26/12/2026 (robot, không qua Claude)"
  }
 };
