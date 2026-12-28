@@ -2,30 +2,30 @@ window.DATA={
  "metrics": [
   {
    "chi_so": "Gửi hàng muộn",
-   "gia_tri": "25.92",
+   "gia_tri": "13.07",
    "muc_tieu": "4",
    "chieu": "max",
    "don_vi": "%",
    "nhom": "Gửi hàng",
-   "ky": "14/12–20/12"
+   "ky": "21/12–27/12"
   },
   {
    "chi_so": "Gửi hàng nhanh",
-   "gia_tri": "91.09",
+   "gia_tri": "90.2",
    "muc_tieu": "90",
    "chieu": "min",
    "don_vi": "%",
    "nhom": "Gửi hàng",
-   "ky": "14/11–13/12"
+   "ky": "21/11–20/12"
   },
   {
    "chi_so": "Hủy đơn do lỗi người bán",
-   "gia_tri": "0.24",
+   "gia_tri": "0",
    "muc_tieu": "2.5",
    "chieu": "max",
    "don_vi": "%",
    "nhom": "Đơn hàng",
-   "ky": "07/12–13/12"
+   "ky": "14/12–20/12"
   },
   {
    "chi_so": "Gửi muộn đơn Hỏa tốc",
@@ -34,7 +34,7 @@ window.DATA={
    "chieu": "max",
    "don_vi": "%",
    "nhom": "Gửi hàng",
-   "ky": "14/12–20/12"
+   "ky": "21/12–27/12"
   },
   {
    "chi_so": "Gửi muộn đơn Trong ngày",
@@ -43,16 +43,16 @@ window.DATA={
    "chieu": "max",
    "don_vi": "%",
    "nhom": "Gửi hàng",
-   "ky": "14/12–20/12"
+   "ky": "21/12–27/12"
   },
   {
    "chi_so": "Đánh giá tiêu cực liên quan người bán",
-   "gia_tri": "0.11",
+   "gia_tri": "0.14",
    "muc_tieu": "0.5",
    "chieu": "max",
    "don_vi": "%",
    "nhom": "Đánh giá",
-   "ky": "27/11–26/12"
+   "ky": "28/11–27/12"
   },
   {
    "chi_so": "Đánh giá tiêu cực liên quan dịch vụ",
@@ -61,16 +61,16 @@ window.DATA={
    "chieu": "max",
    "don_vi": "%",
    "nhom": "Đánh giá",
-   "ky": "27/11–26/12"
+   "ky": "28/11–27/12"
   },
   {
    "chi_so": "Hoàn tiền và trả hàng do lỗi người bán",
-   "gia_tri": "0.15",
+   "gia_tri": "0.11",
    "muc_tieu": "1.5",
    "chieu": "max",
    "don_vi": "%",
    "nhom": "Đơn hàng",
-   "ky": "11/11–10/12"
+   "ky": "12/11–11/12"
   },
   {
    "chi_so": "Thời gian phản hồi trung bình",
@@ -79,7 +79,7 @@ window.DATA={
    "chieu": "max",
    "don_vi": "giờ",
    "nhom": "Chăm sóc khách",
-   "ky": "26/11–25/12"
+   "ky": "27/11–26/12"
   },
   {
    "chi_so": "Tỷ lệ trả lời trong 12 giờ",
@@ -88,7 +88,7 @@ window.DATA={
    "chieu": "min",
    "don_vi": "%",
    "nhom": "Chăm sóc khách",
-   "ky": "26/11–25/12"
+   "ky": "27/11–26/12"
   },
   {
    "chi_so": "Tỷ lệ hài lòng qua chat",
@@ -97,7 +97,7 @@ window.DATA={
    "chieu": "min",
    "don_vi": "%",
    "nhom": "Chăm sóc khách",
-   "ky": "26/11–25/12"
+   "ky": "27/11–26/12"
   }
  ],
  "daily": [
@@ -292,6 +292,12 @@ window.DATA={
    "gui_muon_pct": "25.92",
    "gui_nhanh_pct": "91.09",
    "phan_hoi_gio": "0.76"
+  },
+  {
+   "ngay": "2026-12-28",
+   "gui_muon_pct": "13.07",
+   "gui_nhanh_pct": "90.2",
+   "phan_hoi_gio": "0.76"
   }
  ],
  "issues": [
@@ -452,157 +458,12 @@ window.DATA={
    "trang_thai": "Cảnh báo"
   }
  ],
- "late_daily": [
-  {
-   "ngay": "12/12",
-   "so_don_muon": "21"
-  },
-  {
-   "ngay": "13/12",
-   "so_don_muon": "36"
-  },
-  {
-   "ngay": "14/12",
-   "so_don_muon": "48"
-  },
-  {
-   "ngay": "15/12",
-   "so_don_muon": "13"
-  },
-  {
-   "ngay": "16/12",
-   "so_don_muon": "9"
-  },
-  {
-   "ngay": "17/12",
-   "so_don_muon": "2"
-  },
-  {
-   "ngay": "18/12",
-   "so_don_muon": "22"
-  },
-  {
-   "ngay": "19/12",
-   "so_don_muon": "27"
-  }
- ],
- "late_category": [
-  {
-   "nhom": "Giày",
-   "so_don": "64",
-   "so_san_pham": "67"
-  },
-  {
-   "nhom": "Vợt",
-   "so_don": "59",
-   "so_san_pham": "60"
-  },
-  {
-   "nhom": "Quần áo",
-   "so_don": "47",
-   "so_san_pham": "52"
-  },
-  {
-   "nhom": "Phụ kiện",
-   "so_don": "3",
-   "so_san_pham": "3"
-  },
-  {
-   "nhom": "Dép",
-   "so_don": "3",
-   "so_san_pham": "3"
-  },
-  {
-   "nhom": "Balo",
-   "so_don": "2",
-   "so_san_pham": "2"
-  },
-  {
-   "nhom": "Túi",
-   "so_don": "1",
-   "so_san_pham": "1"
-  }
- ],
- "late_top": [
-  {
-   "san_pham": "Bộ quần áo thể thao nam chính hãng Li-Ning AWBW213",
-   "so_don": "9",
-   "so_san_pham": "9"
-  },
-  {
-   "san_pham": "Giày chạy bộ Nam chính hãng Li-Ning INFINITY 6 ARHW017",
-   "so_don": "8",
-   "so_san_pham": "8"
-  },
-  {
-   "san_pham": "Vợt Cầu Lông Halbertec 3000 Chính Hãng Li-Ning P-AYPV011-4",
-   "so_don": "8",
-   "so_san_pham": "8"
-  },
-  {
-   "san_pham": "Giày cầu lông chính hãng Li-Ning ALMIGHTY V 2.0 ( 8 Màu )",
-   "so_don": "6",
-   "so_san_pham": "6"
-  },
-  {
-   "san_pham": "Vợt cầu lông Li-Ning 3D CALIBAR 300 series (300B,300C,300) dành cho người chơi phong trào, chuyên nghiệp sử dụng vật liệu Carbon siễu dẫn bậc cao",
-   "so_don": "5",
-   "so_san_pham": "5"
-  },
-  {
-   "san_pham": "Vợt cầu lông Li-ning AXFORCE CANNON PRO Blue & Lava 4U & 5U",
-   "so_don": "5",
-   "so_san_pham": "5"
-  },
-  {
-   "san_pham": "Vợt cầu lông Li-Ning HALBERTEC MAGE 4U P-AYPW041-4V",
-   "so_don": "5",
-   "so_san_pham": "5"
-  },
-  {
-   "san_pham": "Lót giày cầu lông chính hãng Li-Ning P-AXZS002-3 dành cho cả nam và nữ, Người chơi phong trào và chuyên nghiệp",
-   "so_don": "4",
-   "so_san_pham": "5"
-  },
-  {
-   "san_pham": "Vợt cầu lông Li-Ning Halbertec 4000 (4U) P-AYPV009-4V",
-   "so_don": "4",
-   "so_san_pham": "4"
-  },
-  {
-   "san_pham": "[NEW] Khung vợt cầu Lông Li-Ning Axforce Warrior - 4U P-AYPW039-4V",
-   "so_don": "4",
-   "so_san_pham": "4"
-  },
-  {
-   "san_pham": "Giày Cầu Lông Chính Hãng Li-Ning Blade 2 SE P-AYTW001 NEW 2026",
-   "so_don": "3",
-   "so_san_pham": "4"
-  },
-  {
-   "san_pham": "Giày cầu lông nam và nữ chính hãng Li-Ning JF LITE AYTU025 dành cho người chơi phong trào và chuyên nghiệp Unisex Sneaker",
-   "so_don": "4",
-   "so_san_pham": "4"
-  },
-  {
-   "san_pham": "Giày Tennis/Pickleball Li-Ning SORTIE SE P-AKPW001 [ NEW 2026 ]",
-   "so_don": "3",
-   "so_san_pham": "3"
-  },
-  {
-   "san_pham": "Vợt Cầu Lông Li-Ning Bladex 800 Speed & Power - 4U P-AYPW003-4V",
-   "so_don": "3",
-   "so_san_pham": "3"
-  },
-  {
-   "san_pham": "Vợt cầu lông chính hãng Li-Ning Aeronaut 9000C (4u) AYPT405-4",
-   "so_don": "3",
-   "so_san_pham": "3"
-  }
- ],
+ "late_daily": [],
+ "late_category": [],
+ "late_top": [],
  "meta": {
-  "ngay_du_lieu": "27/12/2026",
-  "ghi_chu_muon": "178",
-  "doc_luc": "13:10 27/12/2026 (robot, không qua Claude)"
+  "ngay_du_lieu": "28/12/2026",
+  "ghi_chu_muon": "77",
+  "doc_luc": "13:57 28/12/2026 (robot, không qua Claude)"
  }
 };
