@@ -52,7 +52,7 @@ window.DATA={
    "chieu": "max",
    "don_vi": "%",
    "nhom": "Đánh giá",
-   "ky": "28/11–27/12"
+   "ky": "29/11–28/12"
   },
   {
    "chi_so": "Đánh giá tiêu cực liên quan dịch vụ",
@@ -61,7 +61,7 @@ window.DATA={
    "chieu": "max",
    "don_vi": "%",
    "nhom": "Đánh giá",
-   "ky": "28/11–27/12"
+   "ky": "29/11–28/12"
   },
   {
    "chi_so": "Hoàn tiền và trả hàng do lỗi người bán",
@@ -70,34 +70,34 @@ window.DATA={
    "chieu": "max",
    "don_vi": "%",
    "nhom": "Đơn hàng",
-   "ky": "12/11–11/12"
+   "ky": "13/11–12/12"
   },
   {
    "chi_so": "Thời gian phản hồi trung bình",
-   "gia_tri": "0.76",
+   "gia_tri": "0.77",
    "muc_tieu": "1",
    "chieu": "max",
    "don_vi": "giờ",
    "nhom": "Chăm sóc khách",
-   "ky": "27/11–26/12"
+   "ky": "28/11–27/12"
   },
   {
    "chi_so": "Tỷ lệ trả lời trong 12 giờ",
-   "gia_tri": "98.38",
+   "gia_tri": "98.36",
    "muc_tieu": "85",
    "chieu": "min",
    "don_vi": "%",
    "nhom": "Chăm sóc khách",
-   "ky": "27/11–26/12"
+   "ky": "28/11–27/12"
   },
   {
    "chi_so": "Tỷ lệ hài lòng qua chat",
-   "gia_tri": "85.33",
+   "gia_tri": "86.84",
    "muc_tieu": "70",
    "chieu": "min",
    "don_vi": "%",
    "nhom": "Chăm sóc khách",
-   "ky": "27/11–26/12"
+   "ky": "28/11–27/12"
   }
  ],
  "daily": [
@@ -298,9 +298,21 @@ window.DATA={
    "gui_muon_pct": "13.07",
    "gui_nhanh_pct": "90.2",
    "phan_hoi_gio": "0.76"
+  },
+  {
+   "ngay": "2026-12-29",
+   "gui_muon_pct": "13.07",
+   "gui_nhanh_pct": "90.2",
+   "phan_hoi_gio": "0.77"
   }
  ],
  "issues": [
+  {
+   "loai": "Giới hạn đơn hàng của cửa hàng",
+   "noi_dung": "Tỷ lệ gửi hàng muộn cao (Giới hạn đơn hàng của cửa hàng)",
+   "ngay": "28/12/2026",
+   "trang_thai": "Chờ xử lý, Chưa khiếu nại, Còn 33 giờ 6 phút"
+  },
   {
    "loai": "Giới hạn đơn hàng của cửa hàng",
    "noi_dung": "Tỷ lệ gửi hàng muộn cao (Giới hạn đơn hàng của cửa hàng)",
@@ -458,12 +470,143 @@ window.DATA={
    "trang_thai": "Cảnh báo"
   }
  ],
- "late_daily": [],
- "late_category": [],
- "late_top": [],
+ "late_daily": [
+  {
+   "ngay": "20/12",
+   "so_don_muon": "1"
+  },
+  {
+   "ngay": "21/12",
+   "so_don_muon": "1"
+  },
+  {
+   "ngay": "22/12",
+   "so_don_muon": "5"
+  },
+  {
+   "ngay": "23/12",
+   "so_don_muon": "19"
+  },
+  {
+   "ngay": "24/12",
+   "so_don_muon": "7"
+  },
+  {
+   "ngay": "25/12",
+   "so_don_muon": "24"
+  },
+  {
+   "ngay": "26/12",
+   "so_don_muon": "19"
+  }
+ ],
+ "late_category": [
+  {
+   "nhom": "Giày",
+   "so_don": "29",
+   "so_san_pham": "29"
+  },
+  {
+   "nhom": "Quần áo",
+   "so_don": "27",
+   "so_san_pham": "27"
+  },
+  {
+   "nhom": "Vợt",
+   "so_don": "18",
+   "so_san_pham": "18"
+  },
+  {
+   "nhom": "Dép",
+   "so_don": "2",
+   "so_san_pham": "2"
+  },
+  {
+   "nhom": "Balo",
+   "so_don": "1",
+   "so_san_pham": "1"
+  }
+ ],
+ "late_top": [
+  {
+   "san_pham": "Giày chạy bộ Nam chính hãng Li-Ning INFINITY 6 ARHW017",
+   "so_don": "6",
+   "so_san_pham": "6"
+  },
+  {
+   "san_pham": "Áo Khoác Lông Vũ Nam Chính Hãng Li-Ning AYMW161",
+   "so_don": "5",
+   "so_san_pham": "5"
+  },
+  {
+   "san_pham": "Vợt Cầu Lông Halbertec 3000 Chính Hãng Li-Ning P-AYPV011-4",
+   "so_don": "4",
+   "so_san_pham": "4"
+  },
+  {
+   "san_pham": "Giày Chạy Bộ Nam Chính Hãng Li-Ning CHITU 9 ARPW003",
+   "so_don": "3",
+   "so_san_pham": "3"
+  },
+  {
+   "san_pham": "Giày Cầu Lông Chính Hãng Li-Ning THUNDER 2 PRO China Master P-AYAW001-9V",
+   "so_don": "2",
+   "so_san_pham": "2"
+  },
+  {
+   "san_pham": "Giày thời trang Nam Chính hãng Li-Ning Soft Go 3 Slip On AGLW009",
+   "so_don": "2",
+   "so_san_pham": "2"
+  },
+  {
+   "san_pham": "Túi đựng vợt cầu lông chính hãng Li-Ning P-ABLV029 ( 3 màu )",
+   "so_don": "2",
+   "so_san_pham": "2"
+  },
+  {
+   "san_pham": "Lót giày cầu lông chính hãng Li-Ning P-AXZS002-3 dành cho cả nam và nữ, Người chơi phong trào và chuyên nghiệp",
+   "so_don": "2",
+   "so_san_pham": "2"
+  },
+  {
+   "san_pham": "Dép thời trang Unisex chính hãng Li-Ning AGAW007",
+   "so_don": "2",
+   "so_san_pham": "2"
+  },
+  {
+   "san_pham": "Giày chạy bộ Nam chính hãng Li-Ning INFINITY 5 ARHW003 (NEW 2026)",
+   "so_don": "2",
+   "so_san_pham": "2"
+  },
+  {
+   "san_pham": "Giày Cầu Lông Chính Hãng Li-Ning Blade 2 SE P-AYTW001 NEW 2026",
+   "so_don": "2",
+   "so_san_pham": "2"
+  },
+  {
+   "san_pham": "Áo khoác lông vũ Nữ chính hãng Li-Ning AYMW180",
+   "so_don": "2",
+   "so_san_pham": "2"
+  },
+  {
+   "san_pham": "Vợt cầu lông Axforce 9 đã căng sẵn 8.5 kg ( 4 màu ) axforce9",
+   "so_don": "2",
+   "so_san_pham": "2"
+  },
+  {
+   "san_pham": "Áo Khoác Bông Nam Chính Hãng Li-Ning AJMW063",
+   "so_don": "2",
+   "so_san_pham": "2"
+  },
+  {
+   "san_pham": "Áo Khoác Bông Nam Chính Hãng Li-Ning AFDWD93 Phối Nỉ",
+   "so_don": "2",
+   "so_san_pham": "2"
+  }
+ ],
  "meta": {
-  "ngay_du_lieu": "28/12/2026",
-  "ghi_chu_muon": "77",
-  "doc_luc": "13:57 28/12/2026 (robot, không qua Claude)"
+  "ngay_du_lieu": "29/12/2026",
+  "ghi_chu_muon": "76",
+  "doc_luc": "13:10 29/12/2026 (robot, không qua Claude)"
  }
 };
