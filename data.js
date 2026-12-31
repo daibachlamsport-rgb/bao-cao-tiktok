@@ -47,12 +47,12 @@ window.DATA={
   },
   {
    "chi_so": "Đánh giá tiêu cực liên quan người bán",
-   "gia_tri": "0.18",
+   "gia_tri": "0.22",
    "muc_tieu": "0.5",
    "chieu": "max",
    "don_vi": "%",
    "nhom": "Đánh giá",
-   "ky": "30/11–29/12"
+   "ky": "01/12–30/12"
   },
   {
    "chi_so": "Đánh giá tiêu cực liên quan dịch vụ",
@@ -61,7 +61,7 @@ window.DATA={
    "chieu": "max",
    "don_vi": "%",
    "nhom": "Đánh giá",
-   "ky": "30/11–29/12"
+   "ky": "01/12–30/12"
   },
   {
    "chi_so": "Hoàn tiền và trả hàng do lỗi người bán",
@@ -70,25 +70,25 @@ window.DATA={
    "chieu": "max",
    "don_vi": "%",
    "nhom": "Đơn hàng",
-   "ky": "14/11–13/12"
+   "ky": "15/11–14/12"
   },
   {
    "chi_so": "Thời gian phản hồi trung bình",
-   "gia_tri": "0.78",
+   "gia_tri": "0.81",
    "muc_tieu": "1",
    "chieu": "max",
    "don_vi": "giờ",
    "nhom": "Chăm sóc khách",
-   "ky": "29/11–28/12"
+   "ky": "30/11–29/12"
   },
   {
    "chi_so": "Tỷ lệ trả lời trong 12 giờ",
-   "gia_tri": "98.36",
+   "gia_tri": "98.11",
    "muc_tieu": "85",
    "chieu": "min",
    "don_vi": "%",
    "nhom": "Chăm sóc khách",
-   "ky": "29/11–28/12"
+   "ky": "30/11–29/12"
   },
   {
    "chi_so": "Tỷ lệ hài lòng qua chat",
@@ -97,7 +97,7 @@ window.DATA={
    "chieu": "min",
    "don_vi": "%",
    "nhom": "Chăm sóc khách",
-   "ky": "29/11–28/12"
+   "ky": "30/11–29/12"
   }
  ],
  "daily": [
@@ -310,6 +310,12 @@ window.DATA={
    "gui_muon_pct": "13.07",
    "gui_nhanh_pct": "90.2",
    "phan_hoi_gio": "0.78"
+  },
+  {
+   "ngay": "2026-12-31",
+   "gui_muon_pct": "13.07",
+   "gui_nhanh_pct": "90.2",
+   "phan_hoi_gio": "0.81"
   }
  ],
  "issues": [
@@ -344,8 +350,8 @@ window.DATA={
    "trang_thai": "Có cưỡng chế, Đã hết hạn"
   },
   {
-   "loai": "Đã đặt lại tên cửa hàng; Đã đặt lại ảnh đại diện của cửa hàng",
-   "noi_dung": "Vi phạm nhãn hiệu logo và tên cửa hàng (Đã đặt lại tên cửa hàng; Đã đặt lại ảnh đại diện của cửa hàng)",
+   "loai": "Đã đặt lại ảnh đại diện của cửa hàng; Đã đặt lại tên cửa hàng",
+   "noi_dung": "Vi phạm nhãn hiệu logo và tên cửa hàng (Đã đặt lại ảnh đại diện của cửa hàng; Đã đặt lại tên cửa hàng)",
    "ngay": "15/09/2026",
    "trang_thai": "Có cưỡng chế, Không cần khiếu nại"
   },
@@ -611,8 +617,8 @@ window.DATA={
   }
  ],
  "meta": {
-  "ngay_du_lieu": "30/12/2026",
+  "ngay_du_lieu": "31/12/2026",
   "ghi_chu_muon": "76",
-  "doc_luc": "13:10 30/12/2026 (robot, không qua Claude)"
+  "doc_luc": "13:10 31/12/2026 (robot, không qua Claude)"
  }
 };
