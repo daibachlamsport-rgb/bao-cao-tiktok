@@ -52,7 +52,7 @@ window.DATA={
    "chieu": "max",
    "don_vi": "%",
    "nhom": "Đánh giá",
-   "ky": "02/12–31/12"
+   "ky": "03/12–01/01"
   },
   {
    "chi_so": "Đánh giá tiêu cực liên quan dịch vụ",
@@ -61,7 +61,7 @@ window.DATA={
    "chieu": "max",
    "don_vi": "%",
    "nhom": "Đánh giá",
-   "ky": "02/12–31/12"
+   "ky": "03/12–01/01"
   },
   {
    "chi_so": "Hoàn tiền và trả hàng do lỗi người bán",
@@ -70,34 +70,34 @@ window.DATA={
    "chieu": "max",
    "don_vi": "%",
    "nhom": "Đơn hàng",
-   "ky": "16/11–15/12"
+   "ky": "17/11–16/12"
   },
   {
    "chi_so": "Thời gian phản hồi trung bình",
-   "gia_tri": "0.81",
+   "gia_tri": "0.79",
    "muc_tieu": "1",
    "chieu": "max",
    "don_vi": "giờ",
    "nhom": "Chăm sóc khách",
-   "ky": "01/12–30/12"
+   "ky": "02/12–31/12"
   },
   {
    "chi_so": "Tỷ lệ trả lời trong 12 giờ",
-   "gia_tri": "98.11",
+   "gia_tri": "97.73",
    "muc_tieu": "85",
    "chieu": "min",
    "don_vi": "%",
    "nhom": "Chăm sóc khách",
-   "ky": "01/12–30/12"
+   "ky": "02/12–31/12"
   },
   {
    "chi_so": "Tỷ lệ hài lòng qua chat",
-   "gia_tri": "87.01",
+   "gia_tri": "85.71",
    "muc_tieu": "70",
    "chieu": "min",
    "don_vi": "%",
    "nhom": "Chăm sóc khách",
-   "ky": "01/12–30/12"
+   "ky": "02/12–31/12"
   }
  ],
  "daily": [
@@ -322,6 +322,12 @@ window.DATA={
    "gui_muon_pct": "13.07",
    "gui_nhanh_pct": "90.2",
    "phan_hoi_gio": "0.81"
+  },
+  {
+   "ngay": "2027-01-02",
+   "gui_muon_pct": "13.07",
+   "gui_nhanh_pct": "90.2",
+   "phan_hoi_gio": "0.79"
   }
  ],
  "issues": [
@@ -623,7 +629,8 @@ window.DATA={
   }
  ],
  "meta": {
-  "ngay_du_lieu": "01/01/2027",
-  "ghi_chu_muon": "76"
+  "ngay_du_lieu": "02/01/2027",
+  "ghi_chu_muon": "76",
+  "doc_luc": "13:10 02/01/2027 (robot, không qua Claude)"
  }
 };
